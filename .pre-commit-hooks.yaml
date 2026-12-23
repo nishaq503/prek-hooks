@@ -1,0 +1,7 @@
+- id: ban-rust-comments
+  name: Ban non-doc Rust comments
+  description: Forbid inline // and /* */ comments in Rust files while allowing doc comments and SAFETY directives.
+  entry: ban-rust-comments
+  language: python
+  types: [rust]
+

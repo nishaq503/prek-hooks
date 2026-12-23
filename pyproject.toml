@@ -1,0 +1,16 @@
+[project]
+name = "prek-hooks"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "tree-sitter>=0.23.0",
+    "tree-sitter-rust>=0.23.0",
+]
+
+[project.scripts]
+ban-rust-comments = "prek_hooks.ban_rust_comments:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
